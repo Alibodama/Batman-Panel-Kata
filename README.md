@@ -1,3 +1,8 @@
+<!-- ALIBODAMA_PROJECT_PREVIEW -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Alibodama/Alibodama/main/assets/projects/batman-panel-kata.svg" width="100%" alt="Batman Panel Kata — ALIBODAMA project preview" />
+</div>
+
 # 🦇 Batman Panel — KataBump Edition
 
 <p align="center">
